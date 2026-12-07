@@ -11,5 +11,12 @@ module.exports = defineConfig({
     },
     devServer: {
         port: 9090,
+        proxy: {
+            // 本地开发时把 ROM 静态资源转发给 nes-rom-server，生产由 nginx 反代
+            '/romStatic': {
+                target: 'http://127.0.0.1:9999',
+                changeOrigin: true,
+            },
+        },
     },
 })

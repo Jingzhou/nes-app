@@ -3,6 +3,14 @@
 </template>
 
 <style lang="less">
+@font-face {
+    font-family: 'Press Start 2P';
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+    src: url('./assets/fonts/press-start-2p-latin.woff2') format('woff2');
+}
+
 html {
     margin: 0;
     border: 0;
